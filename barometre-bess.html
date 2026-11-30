@@ -1416,7 +1416,7 @@ async function loadFca() {
       data: { labels: pts.map(p => p.d), datasets: [
         { label: S.fca_series_ci, data: pts.map(p => p.ci), borderColor: '#f97316', backgroundColor: 'rgba(249,115,22,.08)', borderWidth: 2, pointRadius: 3, tension: 0.3, spanGaps: true, fill: true },
         { label: S.fca_series_utility, data: pts.map(p => p.ut), borderColor: '#0d1f3c', backgroundColor: 'rgba(13,31,60,.06)', borderWidth: 2, pointRadius: 3, tension: 0.3, spanGaps: true, fill: true }
-      ]},
+      ].filter(ds => ds.data.some(v => v !== null))},  // série sans aucune valeur → absente de la légende
       options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
         plugins: { legend: { display: true, position: 'top', labels: { boxWidth: 10, font: { size: 11 }, color: '#4a5468' } },
                    tooltip: { backgroundColor: '#0d1f3c', titleColor: '#fff', bodyColor: 'rgba(255,255,255,.75)', padding: 10, cornerRadius: 8, callbacks: { label: ctx => ' ' + ctx.dataset.label + ' : ' + ctx.parsed.y + ' €/kWh' } } },

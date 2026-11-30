@@ -1,0 +1,55 @@
+# Baromètre BESS — publication manuelle d'un point « Prix FCA Europe €/kWh »
+#
+# Source : export du Pricelist Generator (prix de vente catalogue agrégés en €/kWh,
+# jamais de prix d'achat). Aucun déclenchement automatique : chaque publication est
+# validée par un humain, puis lancée par :
+#   gh workflow run fca_europe_publish.yml -R synapsun-dev/barometer-graph-gsheet \
+#     -f date=AAAA-MM-JJ -f ci=147.7 -f ut= -f note="..."
+# Écrit (upsert par date) dans l'onglet `bess_fca_europe`, lu par barometre-bess.html.
+name: BESS FCA Europe publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date du point (AAAA-MM-JJ)"
+        required: true
+      ci:
+        description: "C&I €/kWh (vide = pas de valeur)"
+        required: false
+        default: ""
+      ut:
+        description: "Utility €/kWh (vide = pas de valeur)"
+        required: false
+        default: ""
+      note:
+        description: "Note publique (produits retenus, règle)"
+        required: false
+        default: ""
+
+concurrency:
+  group: bess-fca-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r bess-price-scraper/requirements.txt
+      - name: Upsert bess_fca_europe
+        env:
+          GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
+          IN_DATE: ${{ github.event.inputs.date }}
+          IN_CI: ${{ github.event.inputs.ci }}
+          IN_UT: ${{ github.event.inputs.ut }}
+          IN_NOTE: ${{ github.event.inputs.note }}
+        run: cd bess-price-scraper && python push_fca_europe.py --date "$IN_DATE" --ci "$IN_CI" --ut "$IN_UT" --note "$IN_NOTE"
