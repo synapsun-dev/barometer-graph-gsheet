@@ -492,8 +492,9 @@ body{font-family:var(--body);color:var(--g800);background:var(--g50);line-height
     <div class="split fi">
       <div>
         <div class="kpi-row">
-          <div class="kpi"><div class="kpi-label" data-i18n="kpi_fca_ci">C&amp;I · armoire 100–500 kWh</div><div class="kpi-val" id="kpi-fca-ci">…<sup> €/kWh</sup></div><div class="kpi-delta flat" id="delta-fca-ci">—</div><div class="kpi-sub" data-i18n="kpi_fca_sub">FCA entrepôt Europe · HT · hors transport</div></div>
-          <div class="kpi"><div class="kpi-label" data-i18n="kpi_fca_utility">Utility · conteneur ≥ 2 MWh</div><div class="kpi-val" id="kpi-fca-utility">…<sup> €/kWh</sup></div><div class="kpi-delta flat" id="delta-fca-utility">—</div><div class="kpi-sub" data-i18n="kpi_fca_sub">FCA entrepôt Europe · HT · hors transport</div></div>
+          <div class="kpi"><div class="kpi-label" data-i18n="kpi_fca_lcdc">C&amp;I · stockage DC (SYN-BAT-LC-DC)</div><div class="kpi-val" id="kpi-fca-lcdc">…<sup> €/kWh</sup></div><div class="kpi-delta flat" id="delta-fca-lcdc">—</div><div class="kpi-sub" data-i18n="kpi_fca_sub">FCA entrepôt Europe · HT · hors transport</div></div>
+          <div class="kpi"><div class="kpi-label" data-i18n="kpi_fca_lcac">C&amp;I · système AC (SYN-BAT-LC-AC)</div><div class="kpi-val" id="kpi-fca-lcac">…<sup> €/kWh</sup></div><div class="kpi-delta flat" id="delta-fca-lcac">—</div><div class="kpi-sub" data-i18n="kpi_fca_sub">FCA entrepôt Europe · HT · hors transport</div></div>
+          <div class="kpi"><div class="kpi-label" data-i18n="kpi_fca_luac">Utility · système AC (SYN-BAT-LU-AC)</div><div class="kpi-val" id="kpi-fca-luac">…<sup> €/kWh</sup></div><div class="kpi-delta flat" id="delta-fca-luac">—</div><div class="kpi-sub" data-i18n="kpi_fca_sub">FCA entrepôt Europe · HT · hors transport</div></div>
         </div>
         <div class="chart-card">
           <div class="chart-title">
@@ -575,7 +576,7 @@ body{font-family:var(--body);color:var(--g800);background:var(--g50);line-height
 const SHEET_ID          = '1uZeF8NfStd_j7_rBL9pmAcT-RrOM4xQ7PE--Siekidw'; // même Sheet que le baromètre modules
 const ANALYSIS_TAB      = 'Analysis_BESS';          // textes d'analyse propres au BESS
 const ANALYSIS_TAB_PV   = 'Analysis_Barometer';     // repli pour sea_freight / exchange_rate (blocs communs)
-const FCA_TAB           = 'bess_fca_europe';        // date | ci_eur_kwh | utility_eur_kwh | note
+const FCA_TAB           = 'bess_fca_europe';        // date | lc_dc_eur_kwh | lc_ac_eur_kwh | lu_ac_eur_kwh | note
 const BESS_JSON_URL     = 'data/bess.json';         // contrat JSON (export_json.py --tab bess_scrapping)
 const BESS_CSV_TAB      = 'bess_scrapping';         // repli CSV si le JSON est absent
 
@@ -671,10 +672,10 @@ const STRINGS = {
     freight_note:'Un conteneur BESS de 5 MWh voyage en 20\' spécial (classe 9, UN 3536) ; une armoire C&I de 261 kWh part en 40\'HC. Le fret pèse de l\'ordre de quelques €/kWh sur un système utility, davantage sur du C&I.',
     kpi_live:'En direct · Banque Centrale Européenne',
     fx_chart_title:'EUR/USD & EUR/CNY — 12 derniers mois', fx_chart_src:'Banque Centrale Européenne',
-    kpi_fca_ci:'C&I · armoire 100–500 kWh', kpi_fca_utility:'Utility · conteneur ≥ 2 MWh',
+    kpi_fca_lcdc:'C&I · stockage DC (SYN-BAT-LC-DC)', kpi_fca_lcac:'C&I · système AC (SYN-BAT-LC-AC)', kpi_fca_luac:'Utility · système AC (SYN-BAT-LU-AC)',
     kpi_fca_sub:'FCA entrepôt Europe · HT · hors transport',
     fca_chart_title:'Prix FCA Europe par gamme — €/kWh', fca_chart_src:'Synapsun · offres & grilles de prix',
-    fca_series_ci:'C&I (€/kWh)', fca_series_utility:'Utility (€/kWh)',
+    fca_series_lcdc:'SYN-BAT-LC-DC (€/kWh)', fca_series_lcac:'SYN-BAT-LC-AC (€/kWh)', fca_series_luac:'SYN-BAT-LU-AC (€/kWh)',
     footer_disclaimer:'Ces données sont générées automatiquement et peuvent contenir des erreurs.',
     footer_contact_text:'N’hésitez pas à nous le signaler',
     footer_sources:'Sources prix : InfoLink Consulting (lithium, cellules, systèmes Chine) · NREL (structure de coût) · BCE (change) · Synapsun (fret, FCA Europe)',
@@ -729,10 +730,10 @@ const STRINGS = {
     freight_note:'A 5 MWh BESS container ships as a special 20\' (class 9, UN 3536); a 261 kWh C&I cabinet goes in a 40\'HC. Freight weighs a few €/kWh on a utility system, more on C&I.',
     kpi_live:'Live · European Central Bank',
     fx_chart_title:'EUR/USD & EUR/CNY — last 12 months', fx_chart_src:'European Central Bank',
-    kpi_fca_ci:'C&I · cabinet 100–500 kWh', kpi_fca_utility:'Utility · container ≥ 2 MWh',
+    kpi_fca_lcdc:'C&I · DC storage (SYN-BAT-LC-DC)', kpi_fca_lcac:'C&I · AC system (SYN-BAT-LC-AC)', kpi_fca_luac:'Utility · AC system (SYN-BAT-LU-AC)',
     kpi_fca_sub:'FCA Europe warehouse · excl. VAT · excl. transport',
     fca_chart_title:'FCA Europe prices by range — €/kWh', fca_chart_src:'Synapsun · offers & price lists',
-    fca_series_ci:'C&I (€/kWh)', fca_series_utility:'Utility (€/kWh)',
+    fca_series_lcdc:'SYN-BAT-LC-DC (€/kWh)', fca_series_lcac:'SYN-BAT-LC-AC (€/kWh)', fca_series_luac:'SYN-BAT-LU-AC (€/kWh)',
     footer_disclaimer:'This data is generated automatically and may contain errors.',
     footer_contact_text:'Feel free to let us know',
     footer_sources:'Price sources: InfoLink Consulting (lithium, cells, China systems) · NREL (cost structure) · ECB (FX) · Synapsun (freight, FCA Europe)',
@@ -787,10 +788,10 @@ const STRINGS = {
     freight_note:'Ein 5-MWh-BESS-Container reist als Spezial-20\' (Klasse 9, UN 3536); ein 261-kWh-C&I-Schrank im 40\'HC. Die Fracht macht bei Utility-Systemen wenige €/kWh aus, bei C&I mehr.',
     kpi_live:'Live · Europäische Zentralbank',
     fx_chart_title:'EUR/USD & EUR/CNY — letzte 12 Monate', fx_chart_src:'Europäische Zentralbank',
-    kpi_fca_ci:'C&I · Schrank 100–500 kWh', kpi_fca_utility:'Utility · Container ≥ 2 MWh',
+    kpi_fca_lcdc:'C&I · DC-Speicher (SYN-BAT-LC-DC)', kpi_fca_lcac:'C&I · AC-System (SYN-BAT-LC-AC)', kpi_fca_luac:'Utility · AC-System (SYN-BAT-LU-AC)',
     kpi_fca_sub:'FCA Lager Europa · netto · ohne Transport',
     fca_chart_title:'FCA-Preise Europa je Segment — €/kWh', fca_chart_src:'Synapsun · Angebote & Preislisten',
-    fca_series_ci:'C&I (€/kWh)', fca_series_utility:'Utility (€/kWh)',
+    fca_series_lcdc:'SYN-BAT-LC-DC (€/kWh)', fca_series_lcac:'SYN-BAT-LC-AC (€/kWh)', fca_series_luac:'SYN-BAT-LU-AC (€/kWh)',
     footer_disclaimer:'Diese Daten werden automatisch generiert und können Fehler enthalten.',
     footer_contact_text:'Zögern Sie nicht, uns dies mitzuteilen',
     footer_sources:'Preisquellen: InfoLink Consulting (Lithium, Zellen, Systeme China) · NREL (Kostenstruktur) · EZB (Wechselkurse) · Synapsun (Fracht, FCA Europa)',
@@ -845,10 +846,10 @@ const STRINGS = {
     freight_note:'Un container BESS da 5 MWh viaggia in 20\' speciale (classe 9, UN 3536); un armadio C&I da 261 kWh in 40\'HC. Il trasporto pesa pochi €/kWh su un sistema utility, di più sul C&I.',
     kpi_live:'In diretta · Banca Centrale Europea',
     fx_chart_title:'EUR/USD e EUR/CNY — ultimi 12 mesi', fx_chart_src:'Banca Centrale Europea',
-    kpi_fca_ci:'C&I · armadio 100–500 kWh', kpi_fca_utility:'Utility · container ≥ 2 MWh',
+    kpi_fca_lcdc:'C&I · accumulo DC (SYN-BAT-LC-DC)', kpi_fca_lcac:'C&I · sistema AC (SYN-BAT-LC-AC)', kpi_fca_luac:'Utility · sistema AC (SYN-BAT-LU-AC)',
     kpi_fca_sub:'FCA magazzino Europa · IVA esclusa · trasporto escluso',
     fca_chart_title:'Prezzi FCA Europa per gamma — €/kWh', fca_chart_src:'Synapsun · offerte e listini',
-    fca_series_ci:'C&I (€/kWh)', fca_series_utility:'Utility (€/kWh)',
+    fca_series_lcdc:'SYN-BAT-LC-DC (€/kWh)', fca_series_lcac:'SYN-BAT-LC-AC (€/kWh)', fca_series_luac:'SYN-BAT-LU-AC (€/kWh)',
     footer_disclaimer:'Questi dati sono generati automaticamente e potrebbero contenere errori.',
     footer_contact_text:'Non esitate a segnalarcelo',
     footer_sources:'Fonti prezzi: InfoLink Consulting (litio, celle, sistemi Cina) · NREL (struttura dei costi) · BCE (cambio) · Synapsun (trasporto, FCA Europa)',
@@ -903,10 +904,10 @@ const STRINGS = {
     freight_note:'Un contenedor BESS de 5 MWh viaja en 20\' especial (clase 9, UN 3536); un armario C&I de 261 kWh en 40\'HC. El flete pesa unos pocos €/kWh en un sistema utility, más en C&I.',
     kpi_live:'En directo · Banco Central Europeo',
     fx_chart_title:'EUR/USD y EUR/CNY — últimos 12 meses', fx_chart_src:'Banco Central Europeo',
-    kpi_fca_ci:'C&I · armario 100–500 kWh', kpi_fca_utility:'Utility · contenedor ≥ 2 MWh',
+    kpi_fca_lcdc:'C&I · almacenamiento DC (SYN-BAT-LC-DC)', kpi_fca_lcac:'C&I · sistema AC (SYN-BAT-LC-AC)', kpi_fca_luac:'Utility · sistema AC (SYN-BAT-LU-AC)',
     kpi_fca_sub:'FCA almacén Europa · sin IVA · sin transporte',
     fca_chart_title:'Precios FCA Europa por gama — €/kWh', fca_chart_src:'Synapsun · ofertas y listas de precios',
-    fca_series_ci:'C&I (€/kWh)', fca_series_utility:'Utility (€/kWh)',
+    fca_series_lcdc:'SYN-BAT-LC-DC (€/kWh)', fca_series_lcac:'SYN-BAT-LC-AC (€/kWh)', fca_series_luac:'SYN-BAT-LU-AC (€/kWh)',
     footer_disclaimer:'Estos datos se generan automáticamente y pueden contener errores.',
     footer_contact_text:'No dude en indicárnoslo',
     footer_sources:'Fuentes de precios: InfoLink Consulting (litio, células, sistemas China) · NREL (estructura de costos) · BCE (cambio) · Synapsun (flete, FCA Europa)',
@@ -1367,7 +1368,8 @@ function renderCostEvolutionChart(rows) {
 }
 
 // ═══════════════════════════════════════════════════════════════
-// FCA EUROPE — onglet bess_fca_europe (date | ci_eur_kwh | utility_eur_kwh | note)
+// FCA EUROPE — onglet bess_fca_europe (date | lc_dc_eur_kwh | lc_ac_eur_kwh | lu_ac_eur_kwh | note)
+// Moyenne des prix de vente catalogue (niveau A) par gamme SYN — export Pricelist Generator
 // ═══════════════════════════════════════════════════════════════
 let fcaChart = null;
 async function loadFca() {
@@ -1380,17 +1382,19 @@ async function loadFca() {
     if (text.trim().startsWith('<!')) throw new Error('Sheet not public');
     const rows = parseCSV(text);
     const headers = (rows[0] || []).map(h => h.trim().toLowerCase());
-    const iDate = headers.indexOf('date'), iCi = headers.indexOf('ci_eur_kwh'), iUt = headers.indexOf('utility_eur_kwh');
-    if (iDate < 0 || (iCi < 0 && iUt < 0)) throw new Error('empty');
+    const iDate = headers.indexOf('date');
+    const SER = [['lcdc', 'lc_dc_eur_kwh', '#f97316', 'rgba(249,115,22,.08)'], ['lcac', 'lc_ac_eur_kwh', '#2563eb', 'rgba(37,99,235,.06)'], ['luac', 'lu_ac_eur_kwh', '#0d1f3c', 'rgba(13,31,60,.06)']]
+      .map(([k, col, color, bg]) => ({ k, i: headers.indexOf(col), color, bg }));
+    if (iDate < 0 || SER.every(x => x.i < 0)) throw new Error('empty');
     const pts = [];
     for (let i = 1; i < rows.length; i++) {
       const r = rows[i];
       const d = (r[iDate] || '').trim();
       if (!/^\d{4}-\d{2}(-\d{2})?$/.test(d) && !/^\d{2}\/\d{2}\/\d{4}$/.test(d)) continue;
-      const ci = iCi >= 0 ? parseFloat(String(r[iCi]).replace(',', '.')) : NaN;
-      const ut = iUt >= 0 ? parseFloat(String(r[iUt]).replace(',', '.')) : NaN;
-      if (isNaN(ci) && isNaN(ut)) continue;
-      pts.push({ d, ci: isNaN(ci) ? null : ci, ut: isNaN(ut) ? null : ut });
+      const p = { d };
+      for (const x of SER) { const v = x.i >= 0 ? parseFloat(String(r[x.i]).replace(',', '.')) : NaN; p[x.k] = isNaN(v) ? null : v; }
+      if (SER.every(x => p[x.k] === null)) continue;
+      pts.push(p);
     }
     if (!pts.length) throw new Error('empty');
     pts.sort((a, b) => a.d.localeCompare(b.d));
@@ -1405,16 +1409,14 @@ async function loadFca() {
         de.className = 'kpi-delta ' + cls; de.textContent = (cls === 'flat' ? '● ' : (pct > 0 ? '▲ ' : '▼ ')) + pct.toFixed(1).replace('.', ',') + ' %';
       }
     };
-    setKpi('kpi-fca-ci', 'delta-fca-ci', 'ci');
-    setKpi('kpi-fca-utility', 'delta-fca-utility', 'ut');
+    for (const x of SER) setKpi('kpi-fca-' + x.k, 'delta-fca-' + x.k, x.k);
     const canvas = document.getElementById('chart-fca');
     if (fcaChart) fcaChart.destroy();
     fcaChart = new Chart(canvas.getContext('2d'), {
       type: 'line',
-      data: { labels: pts.map(p => p.d), datasets: [
-        { label: S.fca_series_ci, data: pts.map(p => p.ci), borderColor: '#f97316', backgroundColor: 'rgba(249,115,22,.08)', borderWidth: 2, pointRadius: 3, tension: 0.3, spanGaps: true, fill: true },
-        { label: S.fca_series_utility, data: pts.map(p => p.ut), borderColor: '#0d1f3c', backgroundColor: 'rgba(13,31,60,.06)', borderWidth: 2, pointRadius: 3, tension: 0.3, spanGaps: true, fill: true }
-      ].filter(ds => ds.data.some(v => v !== null))},  // série sans aucune valeur → absente de la légende
+      data: { labels: pts.map(p => p.d), datasets: SER
+        .map(x => ({ label: S['fca_series_' + x.k], data: pts.map(p => p[x.k]), borderColor: x.color, backgroundColor: x.bg, borderWidth: 2, pointRadius: 3, tension: 0.3, spanGaps: true, fill: true }))
+        .filter(ds => ds.data.some(v => v !== null))},  // série sans aucune valeur → absente de la légende
       options: { responsive: true, maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
         plugins: { legend: { display: true, position: 'top', labels: { boxWidth: 10, font: { size: 11 }, color: '#4a5468' } },
                    tooltip: { backgroundColor: '#0d1f3c', titleColor: '#fff', bodyColor: 'rgba(255,255,255,.75)', padding: 10, cornerRadius: 8, callbacks: { label: ctx => ' ' + ctx.dataset.label + ' : ' + ctx.parsed.y + ' €/kWh' } } },

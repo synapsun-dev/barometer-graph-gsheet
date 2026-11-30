@@ -306,9 +306,9 @@ AUX_TABS = {
         ["sea_freight"], ["exchange_rate"], ["bess_fca"], ["bess_market_analysis"],
     ],
     "bess_fca_europe": [
-        ["date", "ci_eur_kwh", "utility_eur_kwh", "note"],
-        ["# date YYYY-MM-DD ou YYYY-MM · prix FCA entrepôt Europe HT hors transport, €/kWh · "
-         "C&I = armoire 100-500 kWh · Utility = conteneur ≥ 2 MWh — lignes '#' ignorées", "", "", ""],
+        ["date", "lc_dc_eur_kwh", "lc_ac_eur_kwh", "lu_ac_eur_kwh", "note"],
+        ["# date AAAA-MM-JJ · moyenne des prix de vente catalogue Synapsun (niveau A), HT, départ entrepôt Europe, "
+         "hors transport, €/kWh, par gamme SYN-BAT-LC-DC / SYN-BAT-LC-AC / SYN-BAT-LU-AC — lignes '#' ignorées", "", "", "", ""],
     ],
 }
 
