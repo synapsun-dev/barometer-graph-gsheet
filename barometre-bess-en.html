@@ -71,7 +71,7 @@
     {
       "@type": "Dataset",
       "name": "Synapsun Barometer — BESS Battery Prices",
-      "description": "Weekly time series of storage value chain prices: lithium carbonate, spodumene, LFP ESS cells, BESS systems in China, sea freight, EUR/USD/CNY exchange rates and FCA Europe prices.",
+      "description": "Weekly time series of storage value chain prices: lithium carbonate, LFP ESS cells, BESS systems in China, sea freight, EUR/USD/CNY exchange rates and FCA Europe prices.",
       "url": "https://synapsun.com/battery-barometer",
       "creator": {
         "@type": "Organization",
@@ -83,7 +83,6 @@
       "temporalCoverage": "2024/..",
       "variableMeasured": [
         "Battery-grade lithium carbonate price (RMB/t)",
-        "Spodumene SC6 CIF price (USD/t)",
         "LFP ESS cell prices 100/280/314 Ah (RMB/Wh)",
         "BESS system prices China DC 2h, AC 1h/2h/4h (RMB/Wh)",
         "Shanghai-Europe sea freight (USD/40HC)",
@@ -307,7 +306,7 @@ body{font-family:var(--body);color:var(--g800);background:var(--g50);line-height
     <div class="section-header">
       <div>
         <div class="section-step" data-i18n="s1_step">Étape 1 · Matière première</div>
-        <h2 class="section-title" data-i18n-html="s1_title_html">Prix du carbonate de lithium et du spodumène</h2>
+        <h2 class="section-title" data-i18n-html="s1_title_html">Prix du carbonate de lithium</h2>
       </div>
     </div>
     <div class="split fi">
@@ -646,7 +645,7 @@ const STRINGS = {
     nav1:'Lithium', nav2:'Cellules LFP', nav3:'Structure de coût', nav4:'Systèmes Chine',
     nav5:'Fret maritime', nav6:'Taux de change', nav7:'Prix FCA Europe', nav8:'Analyse Synapsun',
     intro_text:'Ce baromètre suit l\'intégralité de la chaîne de valeur d\'un système de stockage par batterie (BESS) : du carbonate de lithium et des cellules LFP produits en Chine jusqu\'au système livré en Europe (FCA). Chaque étape — matière première, cellule, intégration, logistique, change — influe sur le prix final en €/kWh. Les données sont actualisées automatiquement chaque semaine depuis les sources de référence du secteur.',
-    s1_step:'Étape 1 · Matière première', s1_title:'Prix du carbonate de lithium et du spodumène',
+    s1_step:'Étape 1 · Matière première', s1_title:'Prix du carbonate de lithium',
     s2_step:'Étape 2 · Semi-produit',     s2_title:'Prix des cellules LFP de stockage (100 / 280 / 314 Ah)',
     s3_step:'Étape 3 · Analyse des coûts', s3_title:'Décomposition du coût d\'un système de stockage',
     s4_step:'Étape 4 · Sortie usine',     s4_title:'Prix des systèmes BESS en Chine (conteneurs liquid-cooled)',
@@ -684,7 +683,7 @@ const STRINGS = {
     cta_sub:'Nos experts BESS sont disponibles pour vous accompagner dans vos projets de stockage.',
     cta_btn:'Prendre rendez-vous', sources_label:'Sources :',
     grid_link:'Consulter les grilles de prix',
-    s1_title_html:'Prix du <span class="tip" title="Li₂CO₃ — sel de lithium raffiné (qualité batterie ≥ 99,5 %), matière première de la cathode LFP ; prix spot Chine en RMB par tonne">carbonate de lithium</span> et du <span class="tip" title="Minerai de lithium (LiAlSi₂O₆) concentré à 6 % Li₂O (SC6), surtout australien, transformé en carbonate de lithium en Chine ; prix CIF Chine en USD par tonne">spodumène</span>',
+    s1_title_html:'Prix du <span class="tip" title="Li₂CO₃ — sel de lithium raffiné (qualité batterie ≥ 99,5 %), matière première de la cathode LFP ; prix spot Chine en RMB par tonne">carbonate de lithium</span>',
     s4_note:'Prix d\'adjudication (winning bids) relevés chaque semaine par InfoLink : les intégrateurs les ajustent par paliers, d\'où des plateaux de plusieurs mois (+20 % entre août 2025 et avril 2026, stables depuis) alors que cellules et lithium bougent chaque semaine. Élargir la période (sélecteurs « Du / Au ») pour voir les paliers.',
     bd_c_cell:'Cellules LFP 314 Ah', bd_c_dcrest:'Pack, BMS, thermique, enveloppe, sécurité (bloc DC hors cellules)', bd_c_acrest:'PCS, transformateur, intégration AC',
     bd_c_pack:'Modules & pack (hors cellules)', bd_c_pcs:'PCS 125 kW', bd_c_bms:'BMS & EMS', bd_c_enclosure:'Armoire, câblage, thermique, sécurité incendie', bd_c_integration:'Intégration, tests, transport usine',
@@ -704,7 +703,7 @@ const STRINGS = {
     nav1:'Lithium', nav2:'LFP cells', nav3:'Cost structure', nav4:'China systems',
     nav5:'Sea freight', nav6:'Exchange rates', nav7:'FCA Europe prices', nav8:'Synapsun Analysis',
     intro_text:'This barometer tracks the entire value chain of a battery energy storage system (BESS): from lithium carbonate and LFP cells made in China to the system delivered in Europe (FCA). Each stage — raw material, cell, integration, logistics, exchange rates — impacts the final €/kWh price. Data is updated automatically every week from industry reference sources.',
-    s1_step:'Step 1 · Raw material', s1_title:'Lithium carbonate and spodumene prices',
+    s1_step:'Step 1 · Raw material', s1_title:'Lithium carbonate prices',
     s2_step:'Step 2 · Semi-finished', s2_title:'LFP storage cell prices (100 / 280 / 314 Ah)',
     s3_step:'Step 3 · Cost analysis', s3_title:'Storage system cost breakdown',
     s4_step:'Step 4 · Factory gate', s4_title:'BESS system prices in China (liquid-cooled containers)',
@@ -742,7 +741,7 @@ const STRINGS = {
     cta_sub:'Our BESS experts are available to support your storage projects.',
     cta_btn:'Book a meeting', sources_label:'Sources:',
     grid_link:'View price grids',
-    s1_title_html:'<span class="tip" title="Li₂CO₃ — refined lithium salt (battery grade ≥ 99.5%), raw material of the LFP cathode; China spot price in RMB per tonne">Lithium carbonate</span> and <span class="tip" title="Lithium ore (LiAlSi₂O₆) concentrated to 6% Li₂O (SC6), mostly Australian, converted into lithium carbonate in China; CIF China price in USD per tonne">spodumene</span> prices',
+    s1_title_html:'<span class="tip" title="Li₂CO₃ — refined lithium salt (battery grade ≥ 99.5%), raw material of the LFP cathode; China spot price in RMB per tonne">Lithium carbonate</span> prices',
     s4_note:'Winning-bid prices surveyed weekly by InfoLink: integrators adjust them in steps, hence multi-month plateaus (+20% between August 2025 and April 2026, flat since) while cells and lithium move every week. Widen the period (From / To selectors) to see the steps.',
     bd_c_cell:'LFP 314 Ah cells', bd_c_dcrest:'Pack, BMS, thermal, enclosure, safety (DC block excl. cells)', bd_c_acrest:'PCS, transformer, AC integration',
     bd_c_pack:'Modules & pack (excl. cells)', bd_c_pcs:'PCS 125 kW', bd_c_bms:'BMS & EMS', bd_c_enclosure:'Cabinet, cabling, thermal, fire safety', bd_c_integration:'Integration, testing, factory transport',
@@ -762,7 +761,7 @@ const STRINGS = {
     nav1:'Lithium', nav2:'LFP-Zellen', nav3:'Kostenstruktur', nav4:'Systeme China',
     nav5:'Seefracht', nav6:'Wechselkurse', nav7:'FCA-Preise Europa', nav8:'Synapsun-Analyse',
     intro_text:'Dieses Barometer verfolgt die gesamte Wertschöpfungskette eines Batteriespeichersystems (BESS): vom Lithiumcarbonat und den LFP-Zellen aus China bis zum in Europa gelieferten System (FCA). Jede Stufe — Rohstoff, Zelle, Integration, Logistik, Wechselkurs — beeinflusst den Endpreis in €/kWh. Die Daten werden automatisch jede Woche aus den Referenzquellen der Branche aktualisiert.',
-    s1_step:'Schritt 1 · Rohstoff', s1_title:'Preise für Lithiumcarbonat und Spodumen',
+    s1_step:'Schritt 1 · Rohstoff', s1_title:'Preise für Lithiumcarbonat',
     s2_step:'Schritt 2 · Halbfertigprodukt', s2_title:'Preise für LFP-Speicherzellen (100 / 280 / 314 Ah)',
     s3_step:'Schritt 3 · Kostenanalyse', s3_title:'Kostenaufschlüsselung eines Speichersystems',
     s4_step:'Schritt 4 · Werksausgang', s4_title:'BESS-Systempreise in China (flüssigkeitsgekühlte Container)',
@@ -800,7 +799,7 @@ const STRINGS = {
     cta_sub:'Unsere BESS-Experten stehen Ihnen bei Ihren Speicherprojekten zur Seite.',
     cta_btn:'Termin vereinbaren', sources_label:'Quellen:',
     grid_link:'Preislisten ansehen',
-    s1_title_html:'Preise für <span class="tip" title="Li₂CO₃ — raffiniertes Lithiumsalz (Batteriequalität ≥ 99,5 %), Rohstoff der LFP-Kathode; Spotpreis China in RMB je Tonne">Lithiumcarbonat</span> und <span class="tip" title="Lithiumerz (LiAlSi₂O₆), auf 6 % Li₂O konzentriert (SC6), meist aus Australien, in China zu Lithiumcarbonat verarbeitet; CIF-Preis China in USD je Tonne">Spodumen</span>',
+    s1_title_html:'Preise für <span class="tip" title="Li₂CO₃ — raffiniertes Lithiumsalz (Batteriequalität ≥ 99,5 %), Rohstoff der LFP-Kathode; Spotpreis China in RMB je Tonne">Lithiumcarbonat</span>',
     s4_note:'Von InfoLink wöchentlich erhobene Zuschlagspreise (winning bids): Integratoren passen sie stufenweise an, daher monatelange Plateaus (+20 % zwischen August 2025 und April 2026, seitdem stabil), während Zellen und Lithium wöchentlich schwanken. Zeitraum erweitern (Von / Bis), um die Stufen zu sehen.',
     bd_c_cell:'LFP-Zellen 314 Ah', bd_c_dcrest:'Pack, BMS, Thermik, Gehäuse, Sicherheit (DC-Block ohne Zellen)', bd_c_acrest:'PCS, Trafo, AC-Integration',
     bd_c_pack:'Module & Pack (ohne Zellen)', bd_c_pcs:'PCS 125 kW', bd_c_bms:'BMS & EMS', bd_c_enclosure:'Schrank, Verkabelung, Thermik, Brandschutz', bd_c_integration:'Integration, Tests, Werkstransport',
@@ -820,7 +819,7 @@ const STRINGS = {
     nav1:'Litio', nav2:'Celle LFP', nav3:'Struttura dei costi', nav4:'Sistemi Cina',
     nav5:'Trasporto marittimo', nav6:'Tassi di cambio', nav7:'Prezzi FCA Europa', nav8:'Analisi Synapsun',
     intro_text:'Questo barometro monitora l\'intera catena del valore di un sistema di accumulo a batteria (BESS): dal carbonato di litio e dalle celle LFP prodotte in Cina fino al sistema consegnato in Europa (FCA). Ogni fase — materia prima, cella, integrazione, logistica, cambio — influisce sul prezzo finale in €/kWh. I dati vengono aggiornati automaticamente ogni settimana dalle fonti di riferimento del settore.',
-    s1_step:'Fase 1 · Materia prima', s1_title:'Prezzi del carbonato di litio e dello spodumene',
+    s1_step:'Fase 1 · Materia prima', s1_title:'Prezzi del carbonato di litio',
     s2_step:'Fase 2 · Semilavorato', s2_title:'Prezzi delle celle LFP per accumulo (100 / 280 / 314 Ah)',
     s3_step:'Fase 3 · Analisi dei costi', s3_title:'Scomposizione del costo di un sistema di accumulo',
     s4_step:'Fase 4 · Uscita fabbrica', s4_title:'Prezzi dei sistemi BESS in Cina (container a raffreddamento liquido)',
@@ -858,7 +857,7 @@ const STRINGS = {
     cta_sub:'I nostri esperti BESS sono a disposizione per supportare i vostri progetti di accumulo.',
     cta_btn:'Prenota un appuntamento', sources_label:'Fonti:',
     grid_link:'Consulta i listini prezzi',
-    s1_title_html:'Prezzi del <span class="tip" title="Li₂CO₃ — sale di litio raffinato (grado batteria ≥ 99,5 %), materia prima del catodo LFP; prezzo spot Cina in RMB per tonnellata">carbonato di litio</span> e dello <span class="tip" title="Minerale di litio (LiAlSi₂O₆) concentrato al 6 % Li₂O (SC6), per lo più australiano, trasformato in carbonato di litio in Cina; prezzo CIF Cina in USD per tonnellata">spodumene</span>',
+    s1_title_html:'Prezzi del <span class="tip" title="Li₂CO₃ — sale di litio raffinato (grado batteria ≥ 99,5 %), materia prima del catodo LFP; prezzo spot Cina in RMB per tonnellata">carbonato di litio</span>',
     s4_note:'Prezzi di aggiudicazione (winning bids) rilevati ogni settimana da InfoLink: gli integratori li adeguano a scalini, da cui plateau di diversi mesi (+20 % tra agosto 2025 e aprile 2026, stabili da allora) mentre celle e litio si muovono ogni settimana. Allargare il periodo (selettori Dal / Al) per vedere gli scalini.',
     bd_c_cell:'Celle LFP 314 Ah', bd_c_dcrest:'Pack, BMS, termico, involucro, sicurezza (blocco DC senza celle)', bd_c_acrest:'PCS, trasformatore, integrazione AC',
     bd_c_pack:'Moduli e pack (senza celle)', bd_c_pcs:'PCS 125 kW', bd_c_bms:'BMS ed EMS', bd_c_enclosure:'Armadio, cablaggio, termico, antincendio', bd_c_integration:'Integrazione, collaudo, trasporto fabbrica',
@@ -878,7 +877,7 @@ const STRINGS = {
     nav1:'Litio', nav2:'Células LFP', nav3:'Estructura de costos', nav4:'Sistemas China',
     nav5:'Transporte marítimo', nav6:'Tipos de cambio', nav7:'Precios FCA Europa', nav8:'Análisis Synapsun',
     intro_text:'Este barómetro sigue toda la cadena de valor de un sistema de almacenamiento con baterías (BESS): desde el carbonato de litio y las células LFP producidas en China hasta el sistema entregado en Europa (FCA). Cada etapa — materia prima, célula, integración, logística, cambio — influye en el precio final en €/kWh. Los datos se actualizan automáticamente cada semana a partir de las fuentes de referencia del sector.',
-    s1_step:'Etapa 1 · Materia prima', s1_title:'Precios del carbonato de litio y de la espodumena',
+    s1_step:'Etapa 1 · Materia prima', s1_title:'Precios del carbonato de litio',
     s2_step:'Etapa 2 · Semiproducto', s2_title:'Precios de las células LFP de almacenamiento (100 / 280 / 314 Ah)',
     s3_step:'Etapa 3 · Análisis de costos', s3_title:'Desglose del costo de un sistema de almacenamiento',
     s4_step:'Etapa 4 · Salida de fábrica', s4_title:'Precios de sistemas BESS en China (contenedores refrigerados por líquido)',
@@ -916,7 +915,7 @@ const STRINGS = {
     cta_sub:'Nuestros expertos BESS están disponibles para acompañarle en sus proyectos de almacenamiento.',
     cta_btn:'Concertar una cita', sources_label:'Fuentes:',
     grid_link:'Consultar las listas de precios',
-    s1_title_html:'Precios del <span class="tip" title="Li₂CO₃ — sal de litio refinada (grado batería ≥ 99,5 %), materia prima del cátodo LFP; precio spot China en RMB por tonelada">carbonato de litio</span> y de la <span class="tip" title="Mineral de litio (LiAlSi₂O₆) concentrado al 6 % Li₂O (SC6), sobre todo australiano, transformado en carbonato de litio en China; precio CIF China en USD por tonelada">espodumena</span>',
+    s1_title_html:'Precios del <span class="tip" title="Li₂CO₃ — sal de litio refinada (grado batería ≥ 99,5 %), materia prima del cátodo LFP; precio spot China en RMB por tonelada">carbonato de litio</span>',
     s4_note:'Precios de adjudicación (winning bids) relevados cada semana por InfoLink: los integradores los ajustan por escalones, de ahí mesetas de varios meses (+20 % entre agosto de 2025 y abril de 2026, estables desde entonces) mientras células y litio se mueven cada semana. Ampliar el período (selectores Desde / Hasta) para ver los escalones.',
     bd_c_cell:'Células LFP 314 Ah', bd_c_dcrest:'Pack, BMS, térmico, envolvente, seguridad (bloque DC sin células)', bd_c_acrest:'PCS, transformador, integración AC',
     bd_c_pack:'Módulos y pack (sin células)', bd_c_pcs:'PCS 125 kW', bd_c_bms:'BMS y EMS', bd_c_enclosure:'Armario, cableado, térmico, protección contra incendios', bd_c_integration:'Integración, pruebas, transporte de fábrica',
