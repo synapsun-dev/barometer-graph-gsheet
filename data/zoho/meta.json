@@ -1,10 +1,11 @@
 {
   "sea_freight": {
-    "fetched_at": "2026-11-29T01:51:11Z",
+    "fetched_at": "2026-11-30T19:56:20Z",
     "width": 960,
     "height": 480,
     "source": "https://analytics.zoho.com/open-view/1373627000027120086/d6435972ee5651e23d81649703e4b2320b5f037c5a75c8bb38c908c5e858f431",
     "known_sha256": [
+      "0f7f5292bb6412a02450abe346fcefbea0ae6776089bba5ab185c2a693ba1311",
       "7ce5261fe8e1743c80fa02c09ea6bb27c9be5d7ad248ad14eea111f22749612d",
       "3fadb960f31ddf05ef9ceb73b4ef5ea7064fdffb0fb0c8c5a7a2b5a9f7dfbc7e",
       "8dfd9aa09831ca4238f372bc9b3fb8c2d56803d4a269dc6a57087c93cee2aa1c"
