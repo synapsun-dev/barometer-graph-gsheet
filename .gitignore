@@ -43,3 +43,8 @@ livrables/Data-Barometer-Synapsun_Contexte-Projet.docx
 livrables/Data-Barometer-Synapsun_Manuel.docx
 livrables/documentation-barometre-synapsun.docx
 livrables/PROTOTYPE_PORTAIL_BAROMETRE/
+
+# Routine locale du brouillon hebdo des analyses (prompt, journaux) — jamais sur le repo public
+analyses_hebdo/
+livrables/sources/
+livrables/EMAIL_ANALYSES_BAROMETRE_*
