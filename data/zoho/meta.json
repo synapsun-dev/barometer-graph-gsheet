@@ -1,14 +1,14 @@
 {
   "sea_freight": {
-    "fetched_at": "2026-12-07T20:29:29Z",
+    "fetched_at": "2026-12-08T19:26:09Z",
     "width": 960,
     "height": 480,
     "source": "https://analytics.zoho.com/open-view/1373627000027120086/d6435972ee5651e23d81649703e4b2320b5f037c5a75c8bb38c908c5e858f431",
     "known_sha256": [
+      "db61241e5074d3a2a55a7ec1d009167eafb875ac72eb9e08fb00d69bd16256fe",
       "d9655c36673f1aa9552363bfee0bf0c8f210027bbc58889042d6cf201fd3015a",
       "9d68df9977efac1c72dadfa192b5f328cc9ae517b09ad9e3944a5ecf15da585f",
-      "0f7f5292bb6412a02450abe346fcefbea0ae6776089bba5ab185c2a693ba1311",
-      "7ce5261fe8e1743c80fa02c09ea6bb27c9be5d7ad248ad14eea111f22749612d"
+      "0f7f5292bb6412a02450abe346fcefbea0ae6776089bba5ab185c2a693ba1311"
     ]
   },
   "ddp_europe": {
