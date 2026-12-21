@@ -1,26 +1,26 @@
 {
   "sea_freight": {
-    "fetched_at": "2026-12-18T13:38:03Z",
+    "fetched_at": "2026-12-21T16:36:54Z",
     "width": 960,
     "height": 480,
     "source": "https://analytics.zoho.com/open-view/1373627000027120086/d6435972ee5651e23d81649703e4b2320b5f037c5a75c8bb38c908c5e858f431",
     "known_sha256": [
+      "a658abdaf4c65249a2efebf518c4abe933fff1402b907b995c717657f4ec38d7",
       "8b96f49b73adbc42e2331328b91dcc195ba95bc786a06001dbae1fd20bd85a98",
       "27fac8a7ef4216bd37264590acca02b465d68e3e7bc7b65fb3a51501cda287c3",
-      "db61241e5074d3a2a55a7ec1d009167eafb875ac72eb9e08fb00d69bd16256fe",
-      "d9655c36673f1aa9552363bfee0bf0c8f210027bbc58889042d6cf201fd3015a"
+      "db61241e5074d3a2a55a7ec1d009167eafb875ac72eb9e08fb00d69bd16256fe"
     ]
   },
   "ddp_europe": {
-    "fetched_at": "2026-12-21T00:10:51Z",
+    "fetched_at": "2026-12-21T16:36:54Z",
     "width": 960,
     "height": 480,
     "source": "https://analytics.zoho.com/open-view/1373627000030138796",
     "known_sha256": [
+      "4179a43bbd3a2509423f510e21a3f9c388cac019ee4997450afbe5cd30d59d09",
       "8d6544db09d7f17636d182eebee133d4819b309ee474844950c985a51fba6f04",
       "61345eff1a6c181e7003d75179110d1956000fbcab741037f8a1d465b524c072",
-      "3d26e6c5d548db1860d5ea59a350dc940b059f96ffffc2a1d5c74b22e73d7b86",
-      "4c405d21d3055362a6ab34d7a58ddc542185017e7b437ec6a5ec68a3ac1bde6f"
+      "3d26e6c5d548db1860d5ea59a350dc940b059f96ffffc2a1d5c74b22e73d7b86"
     ]
   }
 }
