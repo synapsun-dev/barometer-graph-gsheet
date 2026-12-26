@@ -12,15 +12,15 @@
     ]
   },
   "ddp_europe": {
-    "fetched_at": "2026-12-25T01:03:38Z",
+    "fetched_at": "2026-12-26T13:57:12Z",
     "width": 960,
     "height": 480,
     "source": "https://analytics.zoho.com/open-view/1373627000030138796",
     "known_sha256": [
+      "5fd789a7c1b142890e8d758cceed7b919987bf764d03469b051b5618cb26ce4b",
       "4179a43bbd3a2509423f510e21a3f9c388cac019ee4997450afbe5cd30d59d09",
       "8d6544db09d7f17636d182eebee133d4819b309ee474844950c985a51fba6f04",
-      "61345eff1a6c181e7003d75179110d1956000fbcab741037f8a1d465b524c072",
-      "3d26e6c5d548db1860d5ea59a350dc940b059f96ffffc2a1d5c74b22e73d7b86"
+      "61345eff1a6c181e7003d75179110d1956000fbcab741037f8a1d465b524c072"
     ]
   }
 }
